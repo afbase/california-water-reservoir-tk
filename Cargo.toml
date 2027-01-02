@@ -75,8 +75,10 @@ serde_json = "1.0.154"
 dioxus = { version = "0.7.10", features = ["web"] }
 dioxus-logger = "0.7.10"
 js-sys = "0.3.107"
-# Held at 0.38: newer releases fail to link for wasm32-unknown-unknown
-# (undefined `rust_sqlite_wasm_host_*` symbols) as of 0.43.
+# Held at 0.40: from 0.41, SQLite's wasm host functions are opt-in, so a plain
+# version bump fails to link for wasm32-unknown-unknown (`cargo check` still
+# passes). To upgrade, use 0.44+ with the `wasm-bindgen` feature and raise
+# rust-version to 1.89.
 rusqlite = { version = "0.40", features = ["bundled"] }
 wasm-bindgen = "0.2.130"
 wasm-bindgen-futures = "0.4.80"
