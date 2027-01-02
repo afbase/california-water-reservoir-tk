@@ -1,0 +1,3 @@
+# The publish image only needs dist/, which the root .dockerignore excludes.
+*
+!dist
