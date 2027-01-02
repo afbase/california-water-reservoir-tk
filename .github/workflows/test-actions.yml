@@ -31,9 +31,10 @@ jobs:
         run: cargo clippy --workspace --all-targets --locked -- -D warnings
       - name: Test
         run: cargo test --workspace --locked
-      - name: Check chart apps compile to WASM
+      # `build`, not `check`: only linking catches missing host functions.
+      - name: Build chart apps for WASM
         run: >-
-          cargo check --locked --target wasm32-unknown-unknown
+          cargo build --locked --target wasm32-unknown-unknown
           --workspace --exclude cwr-cli --exclude cwr-cmd
       - name: Build CLI
         run: cargo build --release --locked --package cwr-cli
