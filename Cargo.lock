@@ -368,7 +368,7 @@ dependencies = [
 
 [[package]]
 name = "chart-cumulative-water"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "cwr-chart-ui",
  "cwr-db",
@@ -383,7 +383,7 @@ dependencies = [
 
 [[package]]
 name = "chart-local-reservoirs"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "cwr-chart-ui",
  "cwr-db",
@@ -399,7 +399,7 @@ dependencies = [
 
 [[package]]
 name = "chart-reservoir-history"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "cwr-chart-ui",
  "cwr-db",
@@ -415,7 +415,7 @@ dependencies = [
 
 [[package]]
 name = "chart-snow-history"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "cwr-chart-ui",
  "cwr-db",
@@ -431,7 +431,7 @@ dependencies = [
 
 [[package]]
 name = "chart-snow-years"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "cwr-chart-ui",
  "cwr-db",
@@ -447,7 +447,7 @@ dependencies = [
 
 [[package]]
 name = "chart-total-snow"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "csv",
  "cwr-chart-ui",
@@ -463,7 +463,7 @@ dependencies = [
 
 [[package]]
 name = "chart-total-water"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "csv",
  "cwr-chart-ui",
@@ -479,7 +479,7 @@ dependencies = [
 
 [[package]]
 name = "chart-water-years"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "cwr-chart-ui",
  "cwr-db",
@@ -812,7 +812,7 @@ dependencies = [
 
 [[package]]
 name = "cwr-cdec"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "chrono",
  "csv",
@@ -824,7 +824,7 @@ dependencies = [
 
 [[package]]
 name = "cwr-chart-ui"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "cwr-data",
  "cwr-db",
@@ -841,7 +841,7 @@ dependencies = [
 
 [[package]]
 name = "cwr-cli"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "anyhow",
  "clap",
@@ -853,7 +853,7 @@ dependencies = [
 
 [[package]]
 name = "cwr-cmd"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "anyhow",
  "chrono",
@@ -869,7 +869,7 @@ dependencies = [
 
 [[package]]
 name = "cwr-data"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "brotli",
  "chrono",
@@ -878,7 +878,7 @@ dependencies = [
 
 [[package]]
 name = "cwr-db"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "anyhow",
  "chrono",
@@ -3607,7 +3607,7 @@ dependencies = [
 
 [[package]]
 name = "table-snow-stats"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "cwr-chart-ui",
  "cwr-db",
@@ -3623,7 +3623,7 @@ dependencies = [
 
 [[package]]
 name = "table-water-year-stats"
-version = "2.1.0"
+version = "2.1.1"
 dependencies = [
  "cwr-chart-ui",
  "cwr-db",
